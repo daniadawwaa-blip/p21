@@ -1,0 +1,61 @@
+# Python
+
+__pycache__/
+
+*.pyc
+
+*.pyo
+
+*.pyd
+
+ 
+
+# Virtual environment
+
+venv/
+
+.env/
+
+ 
+
+# Flask
+
+instance/
+
+*.sqlite3
+
+ 
+
+# Environment variables
+
+.env
+
+ 
+
+# VS Code
+
+.vscode/
+
+ 
+
+# macOS
+
+.DS_Store
+
+ 
+
+# Logs
+
+*.log
+
+ 
+
+# Migrations (optional - usually keep it)
+
+#migrations/
+
+ 
+
+# PostgreSQL dumps (if any)
+
+*.sql
